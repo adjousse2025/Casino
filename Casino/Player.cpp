@@ -1,13 +1,21 @@
 #include "Player.h"
 
-
-Player::Player(string u, string p)
+Player::Player()
 {
-	username = u;
-	pass = p;
+	username = "";
+	pass = "";
 	money = 500;
 	net = 0;
 	debt = 0;
+}
+
+Player::Player(string u, string p, double m, double n, double d)
+{
+	username = u;
+	pass = p;
+	money = m;
+	net = n;
+	debt = d;
 }
 
 void Player::changeUser(string newU)
@@ -18,6 +26,21 @@ void Player::changeUser(string newU)
 void Player::changePass(string newP)
 {
 	pass = newP;
+}
+
+void Player::setMoney(double m)
+{
+	money = m;
+}
+
+void Player::setNet(double n)
+{
+	net = n;
+}
+
+void Player::setDebt(double d)
+{
+	debt = d;
 }
 
 void Player::addBalance(double withdraw)
@@ -92,6 +115,11 @@ double Player::rNet()
 string Player::rName()
 {
 	return username;
+}
+
+string Player::rPass()
+{
+	return pass;
 }
 
 //implement for r roulette later

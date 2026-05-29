@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\powe7\source\repos\Casino\Casino\main.cpp(570,35): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  Casino.vcxproj -> C:\Users\powe7\source\repos\Casino\x64\Debug\Casino.exe
