@@ -1,0 +1,51 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.44.35226.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/powe7/source/repos/casino/casino/roulette.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "7e9f80532ea2320b93abff12cef24eebbaf87d272081bc2affbf70046dca3a70"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/powe7/source/repos/casino/casino/roulette.h"
+          },
+          "hashes": {
+            "sha-256": "c47e666d9d7df7d3f17535d5a9fdcbe1d4bc01690cf7463cf8bca8ae55a98a07"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/powe7/source/repos/casino/casino/header.h"
+          },
+          "hashes": {
+            "sha-256": "bf33b17c06520aaaba1bb3111d945ee7e725911f77f2792d00a1931b3f21dfd0"
+          }
+        }
+      ]
+    }
+  ]
+}
