@@ -11,10 +11,16 @@ class Player
 
 	//constructor
 public:
-	Player(string u, string p);
+	Player();
+	Player(string u, string p, double m, double n, double d);
 	//methods
 	void changeUser(string newU);
 	void changePass(string newP);
+
+	//set attributes for log in
+	void setMoney(double m);
+	void setNet(double n);
+	void setDebt(double d);
 
 	//gain or lose betting money buy adding or losing debt
 	void addBalance(double withdraw);
@@ -34,6 +40,9 @@ public:
 
 	//return username
 	string rName();
+
+	//return password
+	string rPass();
 
 	//implement for r roulette later
 	void clearDebt();
